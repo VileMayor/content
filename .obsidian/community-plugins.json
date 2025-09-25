@@ -1,10 +1,12 @@
 [
-  "dataview",
-  "templater-obsidian",
   "obsidian-5e-statblocks",
-  "dataview-publisher",
-  "obsidian-dialogue-plugin",
   "obsidian-meta-bind-plugin",
+  "obsidian-dialogue-plugin",
+  "dataview",
+  "obsidian-leaflet-plugin",
+  "obsidian-style-settings",
+  "templater-obsidian",
+  "dataview-publisher",
   "calendarium",
-  "obsidian-style-settings"
+  "obsidian-linter"
 ]
