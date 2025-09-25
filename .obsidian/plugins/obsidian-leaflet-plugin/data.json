@@ -1,0 +1,254 @@
+{
+  "mapMarkers": [
+    {
+      "id": "leaflet-map",
+      "lastAccessed": 1758682424965,
+      "markers": [
+        {
+          "id": "Mount Gemmarca",
+          "type": "default",
+          "loc": [
+            -1.125,
+            0.734375
+          ],
+          "link": "ID_798b382a3979",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Regentseat",
+          "type": "default",
+          "loc": [
+            -0.97967529296875,
+            1.15185546875
+          ],
+          "link": "ID_29ebba186a39",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Domusargha",
+          "type": "default",
+          "loc": [
+            -1.20703125,
+            0.83203125
+          ],
+          "link": "ID_e9bbc95bebbb",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Jamrig-ne",
+          "type": "default",
+          "loc": [
+            -1.421875,
+            1.2265625
+          ],
+          "link": "ID_fb689bba3bb9",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "The Seventh Jewel",
+          "type": "default",
+          "loc": [
+            -1.890625,
+            1.4296875
+          ],
+          "link": "ID_88a84a1a8a3b",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Verdikar Jewel",
+          "type": "default",
+          "loc": [
+            -0.875,
+            0.7265625
+          ],
+          "link": "ID_8a39dbabf8c8",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Goliath Jewel",
+          "type": "default",
+          "loc": [
+            -0.546875,
+            0.9140625
+          ],
+          "link": "ID_ca984a6b2bca",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Tlamanal",
+          "type": "default",
+          "loc": [
+            -0.4970703125,
+            0.533203125
+          ],
+          "link": "ID_c94af8282b7a",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Elf City",
+          "type": "default",
+          "loc": [
+            -1.3203125,
+            0.48828125
+          ],
+          "link": "ID_b9f998db4968",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa.webp%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Verdikar/Orc Port",
+          "type": "default",
+          "loc": [
+            -1.549896240234375,
+            0.890625
+          ],
+          "link": "ID_690a89997858",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa%20-%20Picture.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Elven Arrival",
+          "type": "default",
+          "loc": [
+            -1.11328125,
+            0.85546875
+          ],
+          "link": "ID_185b2a8a3a1b",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa%20-%20Picture.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "Halfing Port",
+          "type": "default",
+          "loc": [
+            -0.97088623046875,
+            0.5078125
+          ],
+          "link": "ID_59cbb8ba894a",
+          "layer": "%5B%5BBlack%20and%20White%20Yolsa%20-%20Picture.png%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": [
+        "MOCs/Branches/Salbé.md"
+      ]
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-marker",
+    "color": "#dddddd",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    }
+  },
+  "markerIcons": [],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": false,
+  "layerMarkers": true,
+  "previousVersion": "6.0.5",
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 5
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "hover",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {},
+  "enableDraw": true,
+  "defaultUnitType": "imperial",
+  "defaultTile": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>",
+  "defaultTileSubdomains": "a,b,c,d"
+}

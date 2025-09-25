@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "d86d7d1e0fa161e2",
+    "type": "split",
+    "children": [
+      {
+        "id": "4880de4b7a3441fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70d25d4b9cd1cf62",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          },
+          {
+            "id": "6f4bd25819ad7129",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Goblin.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Goblin"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9627ce42b97a4f9d",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "1529d7ded2b2bb42",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "a8ea4ddc983b6033",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "9d6faa4e8b80ee93",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "c157e42fba4856f3",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "dee478730878e7ed",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "46563b6b81e9e284",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Notes/Goblin.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "8ec7b558d16344a0",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "5b16c0a87f05c437",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Notes/Tifenheim.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "publish:Publish changes...": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-5e-statblocks:Open Creature pane": false,
+      "calendarium:Open Calendarium": false
+    }
+  },
+  "active": "6f4bd25819ad7129",
+  "lastOpenFiles": [
+    "MOCs/Trunk/Development Stages MOC.md",
+    "Notes/Halfing Alencanto.md",
+    "Notes/Pigyunchan-mi.md",
+    "Notes/Snihovyhory.md",
+    "Notes/Tel Ling.md",
+    "Notes/Calendar Lux.md",
+    "Notes/Rubiphal Drolma.md",
+    "Notes/Frost Orc Tribes.md",
+    "Notes/Elf.md",
+    "Notes/Grizwadriel Goðsmiðr.md",
+    "Notes/Dwarf.md",
+    "Notes/Domusargha.md",
+    "Notes/Yolsa.md",
+    "Notes/Die Gottschmiedetron.md",
+    "Notes/Deorumors.md",
+    "Notes/Ur Ur Nesa.md",
+    "index.md",
+    "MOCs/Trunk/New and Recent Files.md",
+    "Notes/Cruentus.md",
+    "Meta-Notes/To Do List.md",
+    "Templates/NPC - Key Template.md",
+    "Templates/NPC - Legendary Template.md",
+    "Templates/NPC - Quick Template.md",
+    "Notes/Red Button World.md",
+    "Notes/Bag of Stasis.md",
+    "Notes/Mana Makers.md",
+    "Files/Koðak Warrior - Picture.jpg",
+    "Files/Black and White Yolsa - Picture.png",
+    "Files/Accurate Firemother - Picture.jpg",
+    "Files/Elven Era Cruentus and Falling Star Stylized Appearance - Picture.jpg",
+    "Files/War of the Felled Star Era Cruentus - Picture.jpg",
+    "Files/Stylized Dawnbringer 1 - Picture.jpg",
+    "Files/Orcish Revival Trag-mö.jpg",
+    "Files/Stylized Dawnbringer 2 - Picture.jpg",
+    "Files",
+    "Notes",
+    "MOCs/Branches",
+    "MOCs/Trunk",
+    "MOCs",
+    "Meta-Notes",
+    "Templates"
+  ]
+}

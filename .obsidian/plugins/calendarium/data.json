@@ -1,0 +1,259 @@
+{
+  "autoParse": false,
+  "calendars": [
+    {
+      "name": "Calendar Lux",
+      "description": null,
+      "id": "ID_b93a397a0beb",
+      "showIntercalarySeparately": true,
+      "static": {
+        "incrementDay": false,
+        "firstWeekDay": 0,
+        "overflow": false,
+        "weekdays": [
+          {
+            "type": "day",
+            "name": "Ruphel-zhak",
+            "id": "ID_39489b0839b9",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Lukar-zhak",
+            "id": "ID_49c90a18682b",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Mukhyi-zhak",
+            "id": "ID_281a1ba93b48",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Blatha-zhak",
+            "id": "ID_f86a7b5979a8",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Virma-zhak",
+            "id": "ID_9bfb58d8693b",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Glumyu-zhak",
+            "id": "ID_5868e96af8a8",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Sekha-zhak",
+            "id": "ID_5beaa8f87998",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Gapa-zhak",
+            "id": "ID_78c809b99878",
+            "number": null
+          },
+          {
+            "type": "day",
+            "name": "Lakma-zhak",
+            "id": "ID_4bf85bc968da",
+            "number": null
+          }
+        ],
+        "months": [
+          {
+            "name": "Moisumdras",
+            "type": "month",
+            "length": 36,
+            "id": "ID_3a39dbc93b8a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moistomgar",
+            "type": "month",
+            "length": 36,
+            "id": "ID_f968b89988d8",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moisrogpen",
+            "type": "month",
+            "length": 36,
+            "id": "ID_981ba85a295b",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moissemak",
+            "type": "month",
+            "length": 36,
+            "id": "ID_eacba82b49fb",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moispunkar",
+            "type": "month",
+            "length": 36,
+            "id": "ID_f808a82869cb",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moisarang",
+            "type": "month",
+            "length": 36,
+            "id": "ID_a9ba1ab8abda",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moisnyerlo",
+            "type": "month",
+            "length": 36,
+            "id": "ID_393adb7b290a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moisarpo",
+            "type": "month",
+            "length": 36,
+            "id": "ID_3b0bc978b87b",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "name": "Moisiwang",
+            "type": "month",
+            "length": 36,
+            "id": "ID_292a9acb78db",
+            "interval": 1,
+            "offset": 0
+          }
+        ],
+        "moons": [
+          {
+            "name": "Rubiphal Drolma",
+            "cycle": 9,
+            "offset": 5,
+            "faceColor": "#ec3931",
+            "shadowColor": "#9096ec",
+            "id": "ID_2ab91aeb5859"
+          },
+          {
+            "name": "Mukha Dekyi",
+            "cycle": 36,
+            "offset": 1,
+            "faceColor": "#0b00eb",
+            "shadowColor": "#292b4a",
+            "id": "ID_7a5bcb1bda98"
+          }
+        ],
+        "displayMoons": true,
+        "displayDayNumber": false,
+        "leapDays": [],
+        "eras": []
+      },
+      "seasonal": {
+        "seasons": [
+          {
+            "id": "ID_3bfaa8db98c8",
+            "name": "Flamma Drangki",
+            "type": "Dated",
+            "kind": "None",
+            "month": 0,
+            "day": 1,
+            "color": "#27a0aa",
+            "weatherOffset": 56,
+            "weatherPeak": 5
+          },
+          {
+            "id": "ID_692b0b085a3b",
+            "name": "Cataracta Drangkyi",
+            "type": "Dated",
+            "kind": "None",
+            "month": 3,
+            "day": 1,
+            "color": "#9a80ce",
+            "weatherOffset": 56,
+            "weatherPeak": 5
+          },
+          {
+            "id": "ID_6a6bf8f8399a",
+            "name": "Flos Drangkyi",
+            "type": "Dated",
+            "kind": "None",
+            "month": 6,
+            "day": 1,
+            "color": "#362f0a",
+            "weatherOffset": 56,
+            "weatherPeak": 5
+          }
+        ],
+        "offset": 0,
+        "type": "Dated",
+        "displayColors": true,
+        "interpolateColors": true,
+        "weather": {
+          "enabled": false,
+          "seed": 1,
+          "tempUnits": "Imperial",
+          "windUnits": "Metric",
+          "primaryWindDirection": "E"
+        }
+      },
+      "locations": {
+        "locations": []
+      },
+      "current": {
+        "year": 1,
+        "month": 0,
+        "day": 1
+      },
+      "events": [],
+      "categories": [],
+      "path": [],
+      "supportInlineEvents": false,
+      "inlineEventTag": "#inline-events"
+    }
+  ],
+  "configDirectory": null,
+  "dailyNotes": false,
+  "dateFormat": "YYYY-MM-DD",
+  "defaultCalendar": "ID_b93a397a0beb",
+  "eventPreview": false,
+  "exit": {
+    "saving": false,
+    "event": false,
+    "calendar": false,
+    "savingEvent": false
+  },
+  "eventFrontmatter": false,
+  "parseDates": false,
+  "version": {
+    "major": 2,
+    "minor": 0,
+    "patch": 0,
+    "beta": null
+  },
+  "debug": false,
+  "askedToMoveFC": false,
+  "askedAboutSync": false,
+  "syncBehavior": "Ask",
+  "inlineEventsTag": null,
+  "paths": [
+    [
+      "/",
+      "DEFAULT"
+    ]
+  ]
+}
