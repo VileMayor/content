@@ -1,0 +1,12 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "draft": "checkbox",
+    "aat-event-start-date": "text",
+    "fc-date": "text",
+    "timeline": "multitext",
+    "fc-render-enabled": "checkbox"
+  }
+}

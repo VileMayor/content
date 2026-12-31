@@ -8,5 +8,6 @@
   "templater-obsidian",
   "dataview-publisher",
   "calendarium",
-  "obsidian-linter"
+  "obsidian-linter",
+  "obsidian-timeline"
 ]
